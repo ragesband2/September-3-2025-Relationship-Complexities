@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Complexities Table</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        h1 {
+            background-color: #3b82f6;
+            color: white;
+            padding: 20px;
+            margin: 0;
+            text-align: center;
+        }
+        
+        .table-container {
+            padding: 20px;
+            overflow-x: auto;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        th {
+            background-color: #f9fafb;
+            font-weight: 600;
+            color: #374151;
+        }
+        
+        tr:hover {
+            background-color: #f9fafb;
+            cursor: pointer;
+        }
+        
+        .content-cell {
+            min-width: 300px;
+        }
+        
+        .image-cell {
+            width: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        img {
+            width: 120px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 5px;
+            transition: filter 2s ease, box-shadow 2s ease;
+        }
+        
+        /* Animation classes */
+        .animate-hue-saturation {
+            animation: hueSaturation 2s ease infinite alternate;
+        }
+        
+        @keyframes hueSaturation {
+            0% { filter: hue-rotate(0deg) saturate(100%); }
+            25% { filter: hue-rotate(90deg) saturate(150%); }
+            50% { filter: hue-rotate(180deg) saturate(200%); }
+            75% { filter: hue-rotate(270deg) saturate(150%); }
+            100% { filter: hue-rotate(360deg) saturate(100%); }
+        }
+        
+        .glow-effect {
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+        }
+        
+        .color-cycle {
+            animation: colorCycle 3s linear infinite;
+        }
+        
+        @keyframes colorCycle {
+            0% { color: #3b82f6; }
+            16.67% { color: #ef4444; }
+            33.33% { color: #10b981; }
+            50% { color: #f59e0b; }
+            66.67% { color: #8b5cf6; }
+            83.33% { color: #ec4899; }
+            100% { color: #3b82f6; }
+        }
+        
+        .speaking-indicator {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 12px;
+            height: 12px;
+            background-color: #10b981;
+            border-radius: 50%;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .speaking-indicator.active {
+            opacity: 1;
+            animation: pulse 1s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: translateY(-50%) scale(1); }
+            50% { transform: translateY(-50%) scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relationship Complexities</h1>
+        <div class="table-container">
+            <table id="complexityTable">
+                <thead>
+                    <tr>
+                        <th>Topic</th>
+                        <th>Content</th>
+                        <th>Visual Representation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr data-text="Is it normal to fall in love with someone while married when your ex has moved on?">
+                        <td>Main Question</td>
+                        <td class="content-cell">Yes, it's normal to experience complex emotions and even fall in love with someone else while married, even if you're also preoccupied with your ex, as feelings aren't always logical and can be overwhelming. However, it's crucial to manage these feelings responsibly and ethically to avoid harming your current relationship.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/emotion1/120/80.jpg" alt="Emotional Complexity"></td>
+                    </tr>
+                    
+                    <tr data-text="Why do these feelings happen?">
+                        <td>Reasons</td>
+                        <td class="content-cell">Complex Emotions: Love is intricate, and humans are capable of developing deep emotional connections outside the boundaries of their marriages.<br><br>Fulfillment Needs: You might be seeking an emotional connection or a 'zing' that has faded in your long-term marriage, leading you to a new person.<br><br>Familiarity and Comfort: Feelings for an ex can sometimes stem from nostalgia, comfort, and familiarity with the past.<br><br>Human Attraction: Being married doesn't mean you stop finding other people attractive, physically or emotionally, which can lead to developing feelings, according to The Baltimore Therapy Center.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/reasons2/120/80.jpg" alt="Psychological Reasons"></td>
+                    </tr>
+                    
+                    <tr data-text="What to consider when you're married and have feelings for someone new?">
+                        <td>Considerations</td>
+                        <td class="content-cell">Focus on Your Marriage: It's vital to consider how these feelings might impact your marriage and your spouse.<br><br>Emotional Responsibility: While feelings can't always be controlled, your actions are a choice, and acting on them can have serious repercussions on your marriage and family.<br><br>Self-Reflection: Take time to understand what your new feelings and your past feelings for your ex are trying to tell you about your emotional needs and your current relationship, suggests Business Insider.<br><br>Seek Support: If you are struggling to manage these complex emotions, speaking with a therapist can provide guidance and a safe space to explore your feelings, notes a Business Insider article.</td>
+                        <td class="image-cell"><img src="https://picsum.photos/seed/advice3/120/80.jpg" alt="Professional Advice"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const rows = document.querySelectorAll('#complexityTable tbody tr');
+            
+            rows.forEach(row => {
+                row.addEventListener('click', function() {
+                    // Remove previous active states
+                    rows.forEach(r => r.classList.remove('animate-hue-saturation', 'glow-effect', 'color-cycle'));
+                    
+                    // Add effects to clicked row
+                    this.classList.add('animate-hue-saturation', 'glow-effect', 'color-cycle');
+                    
+                    // Get text to speak
+                    const textToSpeak = this.getAttribute('data-text');
+                    
+                    // Create speaking indicator
+                    const indicator = document.createElement('div');
+                    indicator.className = 'speaking-indicator';
+                    this.appendChild(indicator);
+                    
+                    // Start speaking
+                    speakText(textToSpeak, () => {
+                        // Remove effects after speaking completes
+                        setTimeout(() => {
+                            this.classList.remove('animate-hue-saturation', 'glow-effect', 'color-cycle');
+                            indicator.remove();
+                        }, 500);
+                    });
+                });
+            });
+            
+            function speakText(text, callback) {
+                if ('speechSynthesis' in window) {
+                    const utterance = new SpeechSynthesisUtterance(text);
+                    utterance.rate = 0.9;
+                    utterance.pitch = 1;
+                    utterance.volume = 1;
+                    
+                    // Use different voices if available
+                    const voices = speechSynthesis.getVoices();
+                    if (voices.length > 0) {
+                        utterance.voice = voices[Math.floor(Math.random() * voices.length)];
+                    }
+                    
+                    utterance.onend = callback;
+                    speechSynthesis.speak(utterance);
+                } else {
+                    console.log("Speech synthesis not supported");
+                    callback();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
